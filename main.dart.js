@@ -1339,7 +1339,7 @@ s.aIX()
 return s},
 d1n(a){return new A.aPK($.bh,a)},
 cCw(){var s,r,q,p,o,n=A.d0W(v.G.window.navigator)
-if(n==null||n.length===0)return B.Pr
+if(n==null||n.length===0)return B.Pq
 s=A.a([],t.ss)
 for(r=n.length,q=0;q<n.length;n.length===r||(0,A.l)(n),++q){p=n[q]
 o=p.split("-")
@@ -16198,7 +16198,7 @@ q=new A.cva()
 p=B.f.a6(s*100)
 o=b==null?"":" "+A.as(b)+" "+B.ay[A.Z(b)-1]
 return new A.X(r,"Booked"+o+": "+p+"% at "+A.n(q.$1(a))+", "+(100-p)+"% at today's "+A.n(q.$1(e)))},
-d6p(a){return B.e.lA(B.Py,new A.bef(a),new A.beg())},
+d6p(a){return B.e.lA(B.Px,new A.bef(a),new A.beg())},
 bdU(a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3){return new A.fz(g,n,a0,i,k,a,a9,q,a8,a1,a2,m,a3,f,o,b3,b2,e,s,l,j,b,p,r,a4,a5,a7,c,b0,b1,d,a6)},
 cO1(b6,b7){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1=null,b2="weightBack",b3="finalCharge",b4=J.a1(b7),b5=b4.h(b7,"number")
 b5=typeof b5=="string"?b5:""
@@ -40659,7 +40659,7 @@ cKl(a,b,c){if(b!=null&&!b.l(0,B.aj))return A.Eo(b.bh(A.d1i(c)),a)
 return a},
 d1i(a){var s,r,q,p,o,n
 if(a<0)return 0
-for(s=0;r=B.Pt[s],q=r.a,a>=q;){if(a===q||s+1===6)return r.b;++s}p=B.Pt[s-1]
+for(s=0;r=B.Ps[s],q=r.a,a>=q;){if(a===q||s+1===6)return r.b;++s}p=B.Ps[s-1]
 o=p.a
 n=p.b
 return n+(a-o)/(q-o)*(r.b-n)},
@@ -58353,7 +58353,7 @@ cLz(a){var s=null,r=new Uint8Array(64),q=new Uint8Array(64),p=new Float32Array(6
 m=A.bA(64,s,!1,m)
 r=new A.aVp(r,q,p,o,n,l,k,m,new Int32Array(2048))
 r.e=r.Qy(B.Qo,B.tc)
-r.f=r.Qy(B.Pv,B.tc)
+r.f=r.Qy(B.Pu,B.tc)
 r.r=r.Qy(B.NZ,B.Pe)
 r.w=r.Qy(B.Pk,B.PC)
 r.aYT()
@@ -83469,7 +83469,7 @@ return!0}}return!0},
 b4O(a){var s,r,q,p
 for(s=!0,r=!0,q=0;q<6;++q){p=a.dd(8)
 if(p!==B.Qn[q])r=!1
-if(p!==B.Px[q])s=!1
+if(p!==B.Pw[q])s=!1
 if(!s&&!r)return-1}return r?0:2},
 b4R(d4,d5){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,d0=this,d1=4294967295,d2=d4.dd(1),d3=((d4.dd(8)<<8|d4.dd(8))<<8|d4.dd(8))>>>0
 d0.c=new Uint8Array(16)
@@ -83827,7 +83827,7 @@ r===$&&A.b()
 if(!(s<r))break
 n=m.bbL()
 if(n<0)return!1
-o=((o<<1|o>>>31)^n)>>>0;++m.w}m.b.jl(B.Px)
+o=((o<<1|o>>>31)^n)>>>0;++m.w}m.b.jl(B.Pw)
 m.b.jk(32,o)
 s=m.b
 r=s.c
@@ -85843,7 +85843,7 @@ if(o<=p)p=o}else{o=m+5
 p=o
 q=0}if(m+4<=p&&s!==-1)n.anT(s,m,a)
 else if(o===p){n.jt(2+(a?1:0),3)
-n.afn(B.tn,B.Pp)}else{n.jt(4+(a?1:0),3)
+n.afn(B.tn,B.Po)}else{n.jt(4+(a?1:0),3)
 m=n.p4.b
 m===$&&A.b()
 s=n.R8.b
@@ -123244,7 +123244,7 @@ n=A.B(p,p.$ti.i("q.E"))
 p=A.o(""+r.length+" open \xb7 "+new A.G(r,new A.c5P(),A.H(r).i("G<1>")).gt(0)+" overdue",a0,a0,a0,a0,a0,A.cl(B.Q,a0,a0,17,600),a0,a0,a0)
 o=t.p
 m=A.a([A.d4(a0,A.o("Open ("+r.length+")",a0,a0,a0,a0,a0,a0,a0,a0,a0),new A.c5Q(q),q.d==null)],o)
-for(l=0;l<5;++l){k=B.Py[l]
+for(l=0;l<5;++l){k=B.Px[l]
 m.push(A.d4(a0,A.o(k.c+" ("+new A.G(s,new A.c5R(k),a1).gt(0)+")",a0,a0,a0,a0,a0,a0,a0,a0,a0),new A.c5S(q,k),q.d===k))}a1=A.a([B.eI,B.a2,new A.pL("Repair no., customer, item\u2026",new A.c5T(q),a0,a0),B.a2,p,B.V,A.cb(m,B.av,6,6),B.V],o)
 if(n.length===0)a1.push(B.W9)
 else{q=A.a([],o)
@@ -129875,7 +129875,7 @@ return A.c(A.kb(""),$async$Kz)
 case 7:s=6
 return A.c(k.T5(b,"whats_new_seen.txt"),$async$Kz)
 case 6:n=b
-if(o.c!=null&&!J.p(n,"b84"))o.q(new A.cgt(o))
+if(o.c!=null&&!J.p(n,"b85"))o.q(new A.cgt(o))
 q=1
 s=5
 break
@@ -129896,7 +129896,7 @@ l=J
 s=7
 return A.c(A.kb(""),$async$Ky)
 case 7:s=6
-return A.c(l.zB(b,"whats_new_seen.txt","b84"),$async$Ky)
+return A.c(l.zB(b,"whats_new_seen.txt","b85"),$async$Ky)
 case 6:q=1
 s=5
 break
@@ -129911,7 +129911,7 @@ case 1:return A.f(p.at(-1),r)}})
 return A.i($async$Ky,r)},
 D(a){var s,r,q,p,o,n,m,l=this,k=null
 if(!l.d)return B.bf
-s=l.e?B.Pn:A.dY(B.Pn,0,A.ek(3,"count",t.q),t.N).fq(0)
+s=l.e?B.PA:A.dY(B.PA,0,A.ek(3,"count",t.q),t.N).fq(0)
 r=A.aU(12)
 q=A.eh(B.bE,1)
 p=t.p
@@ -129919,7 +129919,7 @@ o=A.a([A.am(A.a([B.akm,B.al,A.ae(A.o("New in this update",k,k,k,k,k,A.cl(B.Q,k,k
 for(n=s.length,m=0;m<s.length;s.length===n||(0,A.l)(s),++m)o.push(new A.Y(B.aem,A.o("\u2022 "+s[m],k,k,k,k,k,B.dt,k,k,k),k))
 p=A.a([],p)
 n=l.e
-if(!n)p.push(A.b0(!1,A.o("All 9",k,k,k,k,k,k,k,k,k),k,k,k,k,k,k,new A.cgv(l),k,k))
+if(!n)p.push(A.b0(!1,A.o("All 10",k,k,k,k,k,k,k,k,k),k,k,k,k,k,k,new A.cgv(l),k,k))
 p.push(A.b0(!1,B.bXG,k,k,k,k,k,k,l.gbbC(),k,k))
 o.push(A.am(p,B.B,B.o5,B.r,k))
 return A.aQ(k,A.a4(o,B.a_,B.q,B.r),B.w,k,k,new A.b9(B.a1,k,q,r,k,k,B.ac),k,k,k,B.dI,B.afc,k,k,k)}}
@@ -138086,7 +138086,7 @@ q.push(B.c2v)
 q.push(B.au)
 if(s)q.push(A.o(f.fx===B.bq?"In Stock: available in the shop":"Made to Order: can be made for you",h,h,h,h,h,B.bRJ,h,h,h))
 else{k=t.nw
-q.push(A.iq(!1,h,new A.bae(i,a,g),B.PA,A.cO([f.fx],k),!0,k))}k=!s
+q.push(A.iq(!1,h,new A.bae(i,a,g),B.Pz,A.cO([f.fx],k),!0,k))}k=!s
 if(k){j=f.id
 j=(j==null?"":j).length!==0}else j=!1
 if(j)B.e.B(q,A.a([B.aq,A.o("Tag code: "+A.n(f.id),B.c7u,h,h,h,h,B.iv,h,h,h)],l))
@@ -138958,7 +138958,7 @@ r.push(A.a5(!0,B.t,!1,a,!0,B.v,a,A.a6(),a2.Q,a,a,a,a,a,2,B.aoY,B.u,!0,a,!0,a,!1,
 r.push(B.b3)
 r.push(B.cbO)
 a1=t.nw
-r.push(A.iq(!1,a,new A.c0X(a2),B.PA,A.cO([a2.db],a1),!0,a1))
+r.push(A.iq(!1,a,new A.c0X(a2),B.Pz,A.cO([a2.db],a1),!0,a1))
 if(a2.db===B.bq)B.e.B(r,A.a([B.b3,B.cbM,A.a5(!0,B.t,!1,a,!0,B.v,a,A.a6(),a2.at,a,a,a,a,a,2,B.anZ,B.u,!0,a,!0,a,!1,a,B.C,a,a,a,a,a,a,a,a,1,a,a,!1,a0,a,a,a,a,a,!1,a,a,!1,a,!0,a,B.F,a,a,B.E,B.D,a,a,a,a,a,a,a,!0,B.z,a,B.dD,a,a,a,a),B.b3,B.cbG,A.a5(!0,B.t,!1,a,!0,B.v,a,A.a6(),a2.ax,a,a,a,a,a,2,B.anV,B.u,!0,a,!0,a,!1,a,B.C,a,a,B.c8R,a,a,a,10,a,1,a,a,!1,a0,a,a,a,a,a,!1,a,a,!1,a,!0,a,B.F,a,a,B.E,B.D,a,a,a,a,a,a,a,!0,B.z,a,B.dD,a,a,a,a)],s))
 r.push(B.b3)
 r.push(B.cbH)
@@ -143067,7 +143067,7 @@ n=A.cDI(r.a(n))
 r=n}else r=h
 if(q.h(s,3)!=null){n=q.h(s,3)
 n.toString
-n=B.Pw[A.c7(n)]}else n=h
+n=B.Pv[A.c7(n)]}else n=h
 if(q.h(s,4)!=null){s=q.h(s,4)
 s.toString
 s=B.Qe[A.c7(s)]}else s=h
@@ -143104,7 +143104,7 @@ t.W.a(s)
 r=J.a1(s)
 q=r.h(s,0)
 q.toString
-q=B.Pw[A.c7(q)]
+q=B.Pv[A.c7(q)]
 s=r.h(s,1)
 s.toString
 return new A.Nv(q,B.Qe[A.c7(s)])
@@ -153497,7 +153497,7 @@ r=n.e
 n=n.cx
 q=p.gb_3()
 p.a.toString
-return new A.a3a(m,o,o,new A.bRN(),o,o,o,o,o,r,B.bzS,o,o,o,B.bj5,p.gb_o(),n,o,B.bQO,s,o,q,o,o,B.Pr,!1,!1,o,o,o,new A.lQ(p,t.bT))},
+return new A.a3a(m,o,o,new A.bRN(),o,o,o,o,o,r,B.bzS,o,o,o,B.bj5,p.gb_o(),n,o,B.bQO,s,o,q,o,o,B.Pq,!1,!1,o,o,o,new A.lQ(p,t.bT))},
 D(a){var s,r=null,q=A.qw(!1,!1,this.aMe(a),r,r,r,r,!0,r,r,r,new A.bRP(),r,r)
 this.a.toString
 s=this.d
@@ -208747,7 +208747,7 @@ a1.j(0,a2,g)}}}a7.e=a5
 return!1},
 ald(a,b){var s,r,q,p,o=a.a5(),n=a.a5(),m=a.a2(),l=new A.atg(o,null)
 if(n>13)return l
-s=B.Ps[n]
+s=B.Pr[n]
 r=m*B.ka[n]
 q=a.d
 if((r>4?a.d=a.a2()+b:q)+r>a.c)return l
@@ -211375,7 +211375,7 @@ for(q=0;q<16;){++q
 a.aP(B.NZ[q])}for(p=0;p<=161;++p)a.aP(B.Pe[p])
 a.aP(1)
 for(o=0;o<16;){++o
-a.aP(B.Pv[o])}for(n=0;n<=11;++n)a.aP(B.tc[n])
+a.aP(B.Pu[o])}for(n=0;n<=11;++n)a.aP(B.tc[n])
 a.aP(17)
 for(m=0;m<16;){++m
 a.aP(B.Pk[m])}for(l=0;l<=161;++l)a.aP(B.PC[l])},
@@ -213455,7 +213455,7 @@ A.aoL.prototype={
 aJM(a1){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c=this,b=null,a=A.co(a1,b,0),a0=a1.a5()
 for(s=c.a,r=0;r<a0;++r){q=a1.a5()
 p=a1.a5()
-o=B.Ps[p]
+o=B.Pr[p]
 n=B.ka[p]
 m=a1.a2()
 if(m*n>4)l=a1.a2()
@@ -214504,8 +214504,8 @@ a4.ago(i,new A.lS(j,o,Math.min(384,384),o,!1),c)}}o=n.f
 o===$&&A.b()
 l=A.cPy(p,a6,n.d)
 l.toString
-B.Po[l].$1(r)
-B.Po[l].$1(q)
+B.Pn[l].$1(r)
+B.Pn[l].$1(q)
 l=Math.min(384,384)
 b=new A.lS(j,256,l,256,!1)
 if((o&255)!==0){f=a4.e
@@ -215089,8 +215089,8 @@ B.U.fF(f,0,4,r)}else{q=s.c
 for(i=f.$flags|0,p=0,o=0;o<4;++o,p=k){r=f[o]
 for(n=0;n<4;++n){e=h+n
 m=B.bdG[g[e]][r]
-l=B.Pz[j.c.fT(m[0])]
-for(;l>0;)l=B.Pz[2*l+j.c.fT(m[l])]
+l=B.Py[j.c.fT(m[0])]
+for(;l>0;)l=B.Py[2*l+j.c.fT(m[l])]
 r=-l
 g.$flags&2&&A.v(g)
 g[e]=r}k=p+4
@@ -232976,7 +232976,6 @@ B.bWf=new A.x("No metal",null,null,null,null,null,null,null,null,null,null)
 B.a6X=new A.d3("none",null,B.bWf,t.Zx)
 B.bbv=A.a(s([B.Ei,B.Ej,B.a6X]),t.CK)
 B.bm=A.a(s([1353184337,1399144830,3282310938,2522752826,3412831035,4047871263,2874735276,2466505547,1442459680,4134368941,2440481928,625738485,4242007375,3620416197,2151953702,2409849525,1230680542,1729870373,2551114309,3787521629,41234371,317738113,2744600205,3338261355,3881799427,2510066197,3950669247,3663286933,763608788,3542185048,694804553,1154009486,1787413109,2021232372,1799248025,3715217703,3058688446,397248752,1722556617,3023752829,407560035,2184256229,1613975959,1165972322,3765920945,2226023355,480281086,2485848313,1483229296,436028815,2272059028,3086515026,601060267,3791801202,1468997603,715871590,120122290,63092015,2591802758,2768779219,4068943920,2997206819,3127509762,1552029421,723308426,2461301159,4042393587,2715969870,3455375973,3586000134,526529745,2331944644,2639474228,2689987490,853641733,1978398372,971801355,2867814464,111112542,1360031421,4186579262,1023860118,2919579357,1186850381,3045938321,90031217,1876166148,4279586912,620468249,2548678102,3426959497,2006899047,3175278768,2290845959,945494503,3689859193,1191869601,3910091388,3374220536,0,2206629897,1223502642,2893025566,1316117100,4227796733,1446544655,517320253,658058550,1691946762,564550760,3511966619,976107044,2976320012,266819475,3533106868,2660342555,1338359936,2720062561,1766553434,370807324,179999714,3844776128,1138762300,488053522,185403662,2915535858,3114841645,3366526484,2233069911,1275557295,3151862254,4250959779,2670068215,3170202204,3309004356,880737115,1982415755,3703972811,1761406390,1676797112,3403428311,277177154,1076008723,538035844,2099530373,4164795346,288553390,1839278535,1261411869,4080055004,3964831245,3504587127,1813426987,2579067049,4199060497,577038663,3297574056,440397984,3626794326,4019204898,3343796615,3251714265,4272081548,906744984,3481400742,685669029,646887386,2764025151,3835509292,227702864,2613862250,1648787028,3256061430,3904428176,1593260334,4121936770,3196083615,2090061929,2838353263,3004310991,999926984,2809993232,1852021992,2075868123,158869197,4095236462,28809964,2828685187,1701746150,2129067946,147831841,3873969647,3650873274,3459673930,3557400554,3598495785,2947720241,824393514,815048134,3227951669,935087732,2798289660,2966458592,366520115,1251476721,4158319681,240176511,804688151,2379631990,1303441219,1414376140,3741619940,3820343710,461924940,3089050817,2136040774,82468509,1563790337,1937016826,776014843,1511876531,1389550482,861278441,323475053,2355222426,2047648055,2383738969,2302415851,3995576782,902390199,3991215329,1018251130,1507840668,1064563285,2043548696,3208103795,3939366739,1537932639,342834655,2262516856,2180231114,1053059257,741614648,1598071746,1925389590,203809468,2336832552,1100287487,1895934009,3736275976,2632234200,2428589668,1636092795,1890988757,1952214088,1113045200]),t.t)
-B.Pn=A.a(s(['Item IDs: new pieces get their category\'s letters and the next number (CH12; silver SCH12). Set the 2\u20134 letters in Admin \u2192 Categories & types \u2192 \u22ee \u2192 Item ID letters. Pieces with random PJ-\u2026 IDs: "New IDs" on the same screen, with a preview, then add them to Tags to print.','Settings \u2192 Save customers to my phone contacts (owner, Android app): new customers, also those added on staff phones, are saved to your contacts as "Name (C0)" into your Gmail. Numbers already in your contacts are skipped; nothing is changed or deleted. A one-time button saves customers from before.','Buy on the spot: a third choice, "Ornaments", for gold ornaments and silver articles. Price each line by purity + wastage with labour (\u20b9, \u20b9/g or \u20b9/piece), or by weight \xd7 (rate + labour). It saves his kacchi bill, pays him, then opens the table to tag the pieces.',"Kacchi bill: each line can carry its own labour (\u20b9, \u20b9/g or \u20b9/piece), added to the cash part.",'Reports: "One PDF per series" gives a single file each for sales bills, repair bills, credit notes, old metal vouchers and receipts in the period, in number order (also inside the CA zip).',"Home, Needs attention: updates by itself. A day closed on any phone, booked pieces billed or re-dated, and karigar entries show at once; the backup and rates rows appear on time.","WhatsApp reminders on Home count only the ones not yet sent this month.",'Typing is more forgiving: boxes take "92.5%", "6.14 g", "Rs 500" or "\u20b9500/-". In quick add, purity can be typed as its % (92.5, 925 \u2192 silver 92.5%; 91.6 or 916 \u2192 22K), and a missing purity says where to add it.','Tag code: each piece can have its own short code (e.g. 30, 120), typed in Add stock / Edit piece / quick add. In a tag layout, change the Text box to "Tag code" and each tag prints its piece\'s code. Never shown to customers; stock search finds it.']),t.s)
 B.bIN=new A.X(1,"This month")
 B.bJm=new A.X(3,"3 months")
 B.bJb=new A.X(12,"12 months")
@@ -232986,8 +232985,8 @@ B.bbE=A.a(s([0,2,0.72,1.2,0.95,0.95,0.85,0.95,1.05,1.3,0.9,1.15,0.95,1.5]),t.n)
 B.bbF=A.a(s(['Home \u2192 Book order \u2192 Sunita Joshi \u2192 Item "Ring, ladies, size 12", Gold 22K, Weight g 5, Making % 12.',"Advance: 25000 Cash. Below 70% paid the rate is not booked yet; type 30000 instead to book it. Save, Print slip (preview).","Open the order \u2192 Karigar or vendor \u2192 Suresh Karigar \u2192 Save.","Sales \u2192 Orders \u2192 Anil Patil's order (Ready) \u2192 Deliver: a bill opens with the piece and his \u20b970,000 advance. Weight 12.000 g, pay the rest by bank, Save."]),t.s)
 B.tn=A.a(s([12,8,140,8,76,8,204,8,44,8,172,8,108,8,236,8,28,8,156,8,92,8,220,8,60,8,188,8,124,8,252,8,2,8,130,8,66,8,194,8,34,8,162,8,98,8,226,8,18,8,146,8,82,8,210,8,50,8,178,8,114,8,242,8,10,8,138,8,74,8,202,8,42,8,170,8,106,8,234,8,26,8,154,8,90,8,218,8,58,8,186,8,122,8,250,8,6,8,134,8,70,8,198,8,38,8,166,8,102,8,230,8,22,8,150,8,86,8,214,8,54,8,182,8,118,8,246,8,14,8,142,8,78,8,206,8,46,8,174,8,110,8,238,8,30,8,158,8,94,8,222,8,62,8,190,8,126,8,254,8,1,8,129,8,65,8,193,8,33,8,161,8,97,8,225,8,17,8,145,8,81,8,209,8,49,8,177,8,113,8,241,8,9,8,137,8,73,8,201,8,41,8,169,8,105,8,233,8,25,8,153,8,89,8,217,8,57,8,185,8,121,8,249,8,5,8,133,8,69,8,197,8,37,8,165,8,101,8,229,8,21,8,149,8,85,8,213,8,53,8,181,8,117,8,245,8,13,8,141,8,77,8,205,8,45,8,173,8,109,8,237,8,29,8,157,8,93,8,221,8,61,8,189,8,125,8,253,8,19,9,275,9,147,9,403,9,83,9,339,9,211,9,467,9,51,9,307,9,179,9,435,9,115,9,371,9,243,9,499,9,11,9,267,9,139,9,395,9,75,9,331,9,203,9,459,9,43,9,299,9,171,9,427,9,107,9,363,9,235,9,491,9,27,9,283,9,155,9,411,9,91,9,347,9,219,9,475,9,59,9,315,9,187,9,443,9,123,9,379,9,251,9,507,9,7,9,263,9,135,9,391,9,71,9,327,9,199,9,455,9,39,9,295,9,167,9,423,9,103,9,359,9,231,9,487,9,23,9,279,9,151,9,407,9,87,9,343,9,215,9,471,9,55,9,311,9,183,9,439,9,119,9,375,9,247,9,503,9,15,9,271,9,143,9,399,9,79,9,335,9,207,9,463,9,47,9,303,9,175,9,431,9,111,9,367,9,239,9,495,9,31,9,287,9,159,9,415,9,95,9,351,9,223,9,479,9,63,9,319,9,191,9,447,9,127,9,383,9,255,9,511,9,0,7,64,7,32,7,96,7,16,7,80,7,48,7,112,7,8,7,72,7,40,7,104,7,24,7,88,7,56,7,120,7,4,7,68,7,36,7,100,7,20,7,84,7,52,7,116,7,3,8,131,8,67,8,195,8,35,8,163,8,99,8,227,8]),t.t)
 B.bbI=A.a(s([B.ew]),t.kL)
-B.Po=A.a(s([A.dmz(),A.dmr(),A.dmG(),A.dmE(),A.dmB(),A.dmA(),A.dmC()]),t.ox)
-B.Pp=A.a(s([0,5,16,5,8,5,24,5,4,5,20,5,12,5,28,5,2,5,18,5,10,5,26,5,6,5,22,5,14,5,30,5,1,5,17,5,9,5,25,5,5,5,21,5,13,5,29,5,3,5,19,5,11,5,27,5,7,5,23,5]),t.t)
+B.Pn=A.a(s([A.dmz(),A.dmr(),A.dmG(),A.dmE(),A.dmB(),A.dmA(),A.dmC()]),t.ox)
+B.Po=A.a(s([0,5,16,5,8,5,24,5,4,5,20,5,12,5,28,5,2,5,18,5,10,5,26,5,6,5,22,5,14,5,30,5,1,5,17,5,9,5,25,5,5,5,21,5,13,5,29,5,3,5,19,5,11,5,27,5,7,5,23,5]),t.t)
 B.bbJ=A.a(s(['Accounts \u2192 Metal \u2192 Silver \u2192 Earlier bar \u2192 1250 g, purity estimate 85%, note "Bar 1, mixed customer silver" \u2192 Add bar: a melt lot ML-\u2026 marked estimate.',"Tap the lot \u2192 Send for assay \u2192 Shubh Assay Centre \u2192 Sample only \u2192 5 g \u2192 Send & print slip. The rest of the bar stays in the lot.","With the assay centre \u2192 the slip \u2192 Result 82.4% \u2192 Sample not returned stays on \u2192 Fee \u20b9300 \u2192 Save result: the lot is 82.4% now; 5 g kept as the charge, \u20b9300 in expenses.","Gold: a melt lot \u2192 Send for assay \u2192 Whole bar (computer) \u2192 when it is back type the bar weight (the scratch is the difference), the result and the fee.","Damaged or not selling: Metal \u2192 Gold \u2192 Stock to melt \u2192 tick the pieces \u2192 Damaged \u2192 Make melt lot. Two melt lots into one: Re-melt lots."]),t.s)
 B.du=new A.lA(0,"icon")
 B.dW=new A.lA(1,"input")
@@ -233003,13 +233002,13 @@ B.iE=new A.lA(10,"container")
 B.bbM=A.a(s([B.du,B.dW,B.cH,B.e8,B.e9,B.ea,B.cD,B.dE,B.ha,B.hV,B.iE]),A.az("F<lA>"))
 B.bbN=A.a(s(["Hold the phone upright (portrait).","Piece in the middle, filling most of the frame.","Same background, light and distance for every piece, so the catalog looks even.","Keep the tag out of the photo.","Sharp focus matters more than background: tap the piece on screen before shooting."]),t.s)
 B.bx1=new A.B9("en","US")
-B.Pr=A.a(s([B.bx1]),t.ss)
+B.Pq=A.a(s([B.bx1]),t.ss)
 B.c3A=new A.x("Purity + wastage",null,null,null,null,null,null,null,null,null,null)
 B.a6S=new A.d3("pw",null,B.c3A,t.Zx)
 B.bY9=new A.x("Weight \xd7 (rate + labour)",null,null,null,null,null,null,null,null,null,null)
 B.a70=new A.d3("rate",null,B.bY9,t.Zx)
 B.bbS=A.a(s([B.a6S,B.a70]),t.CK)
-B.Ps=A.a(s([B.aE,B.Jd,B.cr,B.c6,B.dM,B.eV,B.Jh,B.iZ,B.Ji,B.Jj,B.Je,B.Jf,B.Jg]),A.az("F<ms>"))
+B.Pr=A.a(s([B.aE,B.Jd,B.cr,B.c6,B.dM,B.eV,B.Jh,B.iZ,B.Ji,B.Jj,B.Je,B.Jf,B.Jg]),A.az("F<ms>"))
 B.bbU=A.a(s(["New bill \u2192 Prachiti (8828176808) \u2192 Next \u2192 tag 9002.","Tap Old metal (F5 on the PC). Metal Gold, Gross g 6.200, Less g 0.150, Purity % 91.6.","Seller: Photo ID seen \u2192 Driving licence, Number \u2192 MH0520190004821. How did they get it? is optional: tap Bought with bill.","Tap Done: the old ring's value comes off the bill. (No ID? \"ID not given\" saves it with the owner's PIN and lists it for the owner.)","Next: payment: pay the rest in cash. Save & print: the old metal voucher prints with the bill (preview only)."]),t.s)
 B.zK=A.a(s([B.fd,B.fe,B.ff]),t.JK)
 B.cb0=new A.yT(0,0)
@@ -233018,7 +233017,7 @@ B.cb3=new A.yT(3,0.08)
 B.cb4=new A.yT(6,0.11)
 B.cb2=new A.yT(8,0.12)
 B.cb1=new A.yT(12,0.14)
-B.Pt=A.a(s([B.cb0,B.cb5,B.cb3,B.cb4,B.cb2,B.cb1]),A.az("F<yT>"))
+B.Ps=A.a(s([B.cb0,B.cb5,B.cb3,B.cb4,B.cb2,B.cb1]),A.az("F<yT>"))
 B.bj=new A.dU("gold")
 B.cb=new A.dU("silver")
 B.bc4=A.a(s([B.bj,B.cb]),A.az("F<dU>"))
@@ -233083,8 +233082,8 @@ B.CL=new A.kl(16,"unknown")
 B.bc9=A.a(s([B.CK,B.c54,B.c5b,B.CM,B.c5c,B.a3b,B.c5d,B.c5e,B.c5f,B.c5g,B.c55,B.c56,B.c57,B.c58,B.c59,B.c5a,B.CL]),A.az("F<kl>"))
 B.bcb=A.a(s(["CUST LNAME","LAST NAME"]),t.s)
 B.bce=A.a(s(["Sr","Description","HSN","HUID","Purity","Gross wt g","Less wt g","Net wt g","Rate \u20b9/g","Metal value \u20b9","Making %","Making \u20b9","Stones \u20b9","Taxable \u20b9"]),t.s)
-B.Pv=A.a(s([0,0,3,1,1,1,1,1,1,1,1,1,0,0,0,0,0]),t.t)
-B.Pw=A.a(s([B.C0,B.a1a,B.mk]),A.az("F<OV>"))
+B.Pu=A.a(s([0,0,3,1,1,1,1,1,1,1,1,1,0,0,0,0,0]),t.t)
+B.Pv=A.a(s([B.C0,B.a1a,B.mk]),A.az("F<OV>"))
 B.bci=A.a(s([4,0,18,201,6,-1,2,0,7,0,2,1,7,1,2,2,7,2,2,3,7,3,2,4,7,4,2,5,7,5,2,6,7,6,2,7,7,7,2,8,7,8,2,9,7,9,2,10,7,10,2,11,7,11,2,12,7,12,2,13,7,13,2,14,7,14,2,15,7,15,2,16,7,16,2,17,7,17,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,1,1,1,1,2,1,2,1,2,1,2,1,2,1,2,1,2,1,2,1,3,1,3,1,3,1,3,1,3,1,3,1,3,1,3,1,3,1,3,1,3,1,3,1,3,1,3,1,3,1,3,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,4,1,5,1,5,1,6,1,6,1,7,1,7,1,7,1,7,1,7,1,7,1,8,1,8,1,8,1,8,1,8,1,8,1,9,1,9,1,10,1,10,1,11,1,11,1,11,1,11,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,1,12,3,12,153,8,12,1,13,4,13,156,8,13,11,13,12,13,157,1,14,1,14,5,14,162,8,14,10,14,12,14,165,9,14,1,14,1,14,1,15,1,15,1,15,3,15,172,8,15,1,15,5,15,175,8,15,10,15,12,15,178,9,15,3,15,180,8,15,1,15,1,15,1,16,4,16,185,8,16,11,16,12,16,186,1,16,1,16,1,17,1,17,1,17,1,17,5,17,195,8,17,10,17,12,17,198,9,17,1,17,1,17,2,163,176,0,18,1,1,3,2,5,3,7,4,9,5,11,6,13,7,15,8,17,9,19,10,21,11,23,12,25,13,27,14,29,15,31,16,33,17,35,18,1,0,3,5,0,45,45,48,57,65,90,95,95,97,122,3,0,9,10,13,13,32,32,1,0,10,10,213,0,1,1,0,0,0,0,3,1,0,0,0,0,5,1,0,0,0,0,7,1,0,0,0,0,9,1,0,0,0,0,11,1,0,0,0,0,13,1,0,0,0,0,15,1,0,0,0,0,17,1,0,0,0,0,19,1,0,0,0,0,21,1,0,0,0,0,23,1,0,0,0,0,25,1,0,0,0,0,27,1,0,0,0,0,29,1,0,0,0,0,31,1,0,0,0,0,33,1,0,0,0,0,35,1,0,0,0,1,37,1,0,0,0,3,51,1,0,0,0,5,53,1,0,0,0,7,61,1,0,0,0,9,77,1,0,0,0,11,94,1,0,0,0,13,96,1,0,0,0,15,98,1,0,0,0,17,104,1,0,0,0,19,110,1,0,0,0,21,112,1,0,0,0,23,114,1,0,0,0,25,152,1,0,0,0,27,155,1,0,0,0,29,159,1,0,0,0,31,179,1,0,0,0,33,184,1,0,0,0,35,190,1,0,0,0,37,38,5,114,0,0,38,39,5,117,0,0,39,40,5,108,0,0,40,41,5,101,0,0,41,42,5,115,0,0,42,43,5,95,0,0,43,44,5,118,0,0,44,45,5,101,0,0,45,46,5,114,0,0,46,47,5,115,0,0,47,48,5,105,0,0,48,49,5,111,0,0,49,50,5,110,0,0,50,2,1,0,0,0,51,52,5,61,0,0,52,4,1,0,0,0,53,54,5,115,0,0,54,55,5,101,0,0,55,56,5,114,0,0,56,57,5,118,0,0,57,58,5,105,0,0,58,59,5,99,0,0,59,60,5,101,0,0,60,6,1,0,0,0,61,62,5,99,0,0,62,63,5,108,0,0,63,64,5,111,0,0,64,65,5,117,0,0,65,66,5,100,0,0,66,67,5,46,0,0,67,68,5,102,0,0,68,69,5,105,0,0,69,70,5,114,0,0,70,71,5,101,0,0,71,72,5,115,0,0,72,73,5,116,0,0,73,74,5,111,0,0,74,75,5,114,0,0,75,76,5,101,0,0,76,8,1,0,0,0,77,78,5,102,0,0,78,79,5,105,0,0,79,80,5,114,0,0,80,81,5,101,0,0,81,82,5,98,0,0,82,83,5,97,0,0,83,84,5,115,0,0,84,85,5,101,0,0,85,86,5,46,0,0,86,87,5,115,0,0,87,88,5,116,0,0,88,89,5,111,0,0,89,90,5,114,0,0,90,91,5,97,0,0,91,92,5,103,0,0,92,93,5,101,0,0,93,10,1,0,0,0,94,95,5,123,0,0,95,12,1,0,0,0,96,97,5,125,0,0,97,14,1,0,0,0,98,99,5,109,0,0,99,100,5,97,0,0,100,101,5,116,0,0,101,102,5,99,0,0,102,103,5,104,0,0,103,16,1,0,0,0,104,105,5,97,0,0,105,106,5,108,0,0,106,107,5,108,0,0,107,108,5,111,0,0,108,109,5,119,0,0,109,18,1,0,0,0,110,111,5,44,0,0,111,20,1,0,0,0,112,113,5,47,0,0,113,22,1,0,0,0,114,115,5,61,0,0,115,116,5,42,0,0,116,117,5,42,0,0,117,24,1,0,0,0,118,119,5,114,0,0,119,120,5,101,0,0,120,121,5,97,0,0,121,153,5,100,0,0,122,123,5,119,0,0,123,124,5,114,0,0,124,125,5,105,0,0,125,126,5,116,0,0,126,153,5,101,0,0,127,128,5,103,0,0,128,129,5,101,0,0,129,153,5,116,0,0,130,131,5,108,0,0,131,132,5,105,0,0,132,133,5,115,0,0,133,153,5,116,0,0,134,135,5,99,0,0,135,136,5,114,0,0,136,137,5,101,0,0,137,138,5,97,0,0,138,139,5,116,0,0,139,153,5,101,0,0,140,141,5,117,0,0,141,142,5,112,0,0,142,143,5,100,0,0,143,144,5,97,0,0,144,145,5,116,0,0,145,153,5,101,0,0,146,147,5,100,0,0,147,148,5,101,0,0,148,149,5,108,0,0,149,150,5,101,0,0,150,151,5,116,0,0,151,153,5,101,0,0,152,118,1,0,0,0,152,122,1,0,0,0,152,127,1,0,0,0,152,130,1,0,0,0,152,134,1,0,0,0,152,140,1,0,0,0,152,146,1,0,0,0,153,26,1,0,0,0,154,156,7,0,0,0,155,154,1,0,0,0,156,157,1,0,0,0,157,155,1,0,0,0,157,158,1,0,0,0,158,28,1,0,0,0,159,163,5,39,0,0,160,162,9,0,0,0,161,160,1,0,0,0,162,165,1,0,0,0,163,164,1,0,0,0,163,161,1,0,0,0,164,166,1,0,0,0,165,163,1,0,0,0,166,167,5,39,0,0,167,30,1,0,0,0,168,171,5,58,0,0,169,170,5,105,0,0,170,172,5,102,0,0,171,169,1,0,0,0,171,172,1,0,0,0,172,176,1,0,0,0,173,175,9,0,0,0,174,173,1,0,0,0,175,178,1,0,0,0,176,177,1,0,0,0,176,174,1,0,0,0,177,180,1,0,0,0,178,176,1,0,0,0,179,168,1,0,0,0,179,180,1,0,0,0,180,181,1,0,0,0,181,182,5,59,0,0,182,32,1,0,0,0,183,185,7,1,0,0,184,183,1,0,0,0,185,186,1,0,0,0,186,184,1,0,0,0,186,187,1,0,0,0,187,188,1,0,0,0,188,189,6,16,0,0,189,34,1,0,0,0,190,191,5,47,0,0,191,192,5,47,0,0,192,196,1,0,0,0,193,195,8,2,0,0,194,193,1,0,0,0,195,198,1,0,0,0,196,194,1,0,0,0,196,197,1,0,0,0,197,199,1,0,0,0,198,196,1,0,0,0,199,200,6,17,0,0,200,36,1,0,0,0,9,0,152,157,163,171,176,179,186,196,1,6,0,0]),t.t)
 B.k6=A.a(s([0,79764919,159529838,222504665,319059676,398814059,445009330,507990021,638119352,583659535,797628118,726387553,890018660,835552979,1015980042,944750013,1276238704,1221641927,1167319070,1095957929,1595256236,1540665371,1452775106,1381403509,1780037320,1859660671,1671105958,1733955601,2031960084,2111593891,1889500026,1952343757,2552477408,2632100695,2443283854,2506133561,2334638140,2414271883,2191915858,2254759653,3190512472,3135915759,3081330742,3009969537,2905550212,2850959411,2762807018,2691435357,3560074640,3505614887,3719321342,3648080713,3342211916,3287746299,3467911202,3396681109,4063920168,4143685023,4223187782,4286162673,3779000052,3858754371,3904687514,3967668269,881225847,809987520,1023691545,969234094,662832811,591600412,771767749,717299826,311336399,374308984,453813921,533576470,25881363,88864420,134795389,214552010,2023205639,2086057648,1897238633,1976864222,1804852699,1867694188,1645340341,1724971778,1587496639,1516133128,1461550545,1406951526,1302016099,1230646740,1142491917,1087903418,2896545431,2825181984,2770861561,2716262478,3215044683,3143675388,3055782693,3001194130,2326604591,2389456536,2200899649,2280525302,2578013683,2640855108,2418763421,2498394922,3769900519,3832873040,3912640137,3992402750,4088425275,4151408268,4197601365,4277358050,3334271071,3263032808,3476998961,3422541446,3585640067,3514407732,3694837229,3640369242,1762451694,1842216281,1619975040,1682949687,2047383090,2127137669,1938468188,2001449195,1325665622,1271206113,1183200824,1111960463,1543535498,1489069629,1434599652,1363369299,622672798,568075817,748617968,677256519,907627842,853037301,1067152940,995781531,51762726,131386257,177728840,240578815,269590778,349224269,429104020,491947555,4046411278,4126034873,4172115296,4234965207,3794477266,3874110821,3953728444,4016571915,3609705398,3555108353,3735388376,3664026991,3290680682,3236090077,3449943556,3378572211,3174993278,3120533705,3032266256,2961025959,2923101090,2868635157,2813903052,2742672763,2604032198,2683796849,2461293480,2524268063,2284983834,2364738477,2175806836,2238787779,1569362073,1498123566,1409854455,1355396672,1317987909,1246755826,1192025387,1137557660,2072149281,2135122070,1912620623,1992383480,1753615357,1816598090,1627664531,1707420964,295390185,358241886,404320391,483945776,43990325,106832002,186451547,266083308,932423249,861060070,1041341759,986742920,613929101,542559546,756411363,701822548,3316196985,3244833742,3425377559,3370778784,3601682597,3530312978,3744426955,3689838204,3819031489,3881883254,3928223919,4007849240,4037393693,4100235434,4180117107,4259748804,2310601993,2373574846,2151335527,2231098320,2596047829,2659030626,2470359227,2550115596,2947551409,2876312838,2788305887,2733848168,3165939309,3094707162,3040238851,2985771188]),t.t)
 B.lZ=new A.eL(B.bt,12,!1)
@@ -233124,14 +233123,14 @@ B.aqq=new A.tb(6,"SKIP")
 B.aqr=new A.tb(7,"TYPE")
 B.bcx=A.a(s([B.aqk,B.aql,B.aqm,B.aqn,B.aqo,B.aqp,B.aqq,B.aqr]),A.az("F<tb>"))
 B.bcA=A.a(s(["Home \u2192 Add stock \u2192 Category Rings, Type Ladies, Gold 22K, Gross g 3.560, Net g 3.560, HUID AB12C9.","Save & print tag: the tag would go to the Zebra printer (switched off in training).","Shop PC: Home \u2192 Add stock opens the quick add table: one row per piece, Enter to move on, Ctrl+S saves all.","Stock \u2192 Loose & coins \u2192 Gold nosepins 22K \u2192 Add pieces: 10 pcs, 3.000 g \u2192 Save.","Stock \u2192 Tally: scan 9001 and 9002 to see how a stock count works."]),t.s)
-B.Px=A.a(s([23,114,69,56,80,144]),t.t)
+B.Pw=A.a(s([23,114,69,56,80,144]),t.t)
 B.bcB=A.a(s([0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.25,0.389,0.555,0.5,0.5,0.833,0.778,0.278,0.333,0.333,0.5,0.57,0.25,0.333,0.25,0.278,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.333,0.333,0.57,0.57,0.57,0.5,0.832,0.667,0.667,0.667,0.722,0.667,0.667,0.722,0.778,0.389,0.5,0.667,0.611,0.889,0.722,0.722,0.611,0.722,0.667,0.556,0.611,0.722,0.667,0.889,0.667,0.611,0.611,0.333,0.278,0.333,0.57,0.5,0.333,0.5,0.5,0.444,0.5,0.444,0.333,0.5,0.556,0.278,0.278,0.5,0.278,0.778,0.556,0.5,0.5,0.5,0.389,0.389,0.278,0.556,0.444,0.667,0.5,0.444,0.389,0.348,0.22,0.348,0.57,0.35,0.5,0.35,0.333,0.5,0.5,1,0.5,0.5,0.333,1,0.556,0.333,0.944,0.35,0.611,0.35,0.35,0.333,0.333,0.5,0.5,0.35,0.5,1,0.333,1,0.389,0.333,0.722,0.35,0.389,0.611,0.25,0.389,0.5,0.5,0.5,0.5,0.22,0.5,0.333,0.747,0.266,0.5,0.606,0.333,0.747,0.333,0.4,0.57,0.3,0.3,0.333,0.576,0.5,0.25,0.333,0.3,0.3,0.5,0.75,0.75,0.75,0.5,0.667,0.667,0.667,0.667,0.667,0.667,0.944,0.667,0.667,0.667,0.667,0.667,0.389,0.389,0.389,0.389,0.722,0.722,0.722,0.722,0.722,0.722,0.722,0.57,0.722,0.722,0.722,0.722,0.722,0.611,0.611,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.722,0.444,0.444,0.444,0.444,0.444,0.278,0.278,0.278,0.278,0.5,0.556,0.5,0.5,0.5,0.5,0.5,0.57,0.5,0.556,0.556,0.556,0.556,0.444,0.5,0.444]),t.n)
 B.h3=new A.r1("Received",0,"received")
 B.hI=new A.r1("With karigar",1,"withKarigar")
 B.cQ=new A.r1("Back \xb7 ready",2,"back")
 B.dA=new A.r1("Delivered",3,"delivered")
 B.dR=new A.r1("Returned, not repaired",4,"returned")
-B.Py=A.a(s([B.h3,B.hI,B.cQ,B.dA,B.dR]),A.az("F<r1>"))
+B.Px=A.a(s([B.h3,B.hI,B.cQ,B.dA,B.dR]),A.az("F<r1>"))
 B.ZX=new A.a_1(0,"source")
 B.ZY=new A.a_1(1,"over")
 B.bcF=A.a(s([B.ZX,B.ZY]),A.az("F<a_1>"))
@@ -233151,7 +233150,7 @@ B.oQ=new A.Im(3,"float")
 B.bcK=A.a(s([B.c4X,B.a39,B.bW,B.oQ]),A.az("F<Im>"))
 B.bcN=A.a(s([-1,0,0,1,0,0,-1,0,1,0,0,0,-1,1,0,1,1,1,1,0]),t.n)
 B.bcO=A.a(s([17,18,0,1,2,3,4,5,16,6,7,8,9,10,11,12,13,14,15]),t.t)
-B.Pz=A.a(s([-0.0,1,-1,2,-2,3,4,6,-3,5,-4,-5,-6,7,-7,8,-8,-9]),t.t)
+B.Py=A.a(s([-0.0,1,-1,2,-2,3,4,6,-3,5,-4,-5,-6,7,-7,8,-8,-9]),t.t)
 B.bcQ=A.a(s(["USER PINCODE","PINCODE","PIN"]),t.s)
 B.a5h=new A.ad_(2,"outer")
 B.Fu=new A.ap(0.09803921568627451,0,0,0,B.W)
@@ -233191,7 +233190,7 @@ B.c41=new A.x("In Stock",null,null,null,null,null,null,null,null,null,null)
 B.a7d=new A.d3(B.bq,null,B.c41,t.KO)
 B.bYw=new A.x("Made to Order",null,null,null,null,null,null,null,null,null,null)
 B.a7b=new A.d3(B.j8,null,B.bYw,t.KO)
-B.PA=A.a(s([B.a7d,B.a7b]),A.az("F<d3<lo>>"))
+B.Pz=A.a(s([B.a7d,B.a7b]),A.az("F<d3<lo>>"))
 B.bdj=A.a(s(["Damaged","Not selling","Other"]),t.s)
 B.bPd=new A.a22(0,"left")
 B.bPe=new A.a22(1,"right")
@@ -233230,6 +233229,7 @@ B.d4=new A.yz(0,"rtl")
 B.cc=new A.yz(1,"ltr")
 B.zN=A.a(s([B.d4,B.cc]),A.az("F<yz>"))
 B.bdB=A.a(s(["PID","DATE","METAL","CATEGORY","ITEM DET","QTY","NT WT","P.R.","HUID","SIZE","STATUS","TAG NO","STONE WT","STONE QYT"]),t.s)
+B.PA=A.a(s(["Save customers to my contacts: the list now shows the Gmail accounts on the phone, asks every time it is switched on, and lets you type a Gmail address if it isn't listed.",'Item IDs: new pieces get their category\'s letters and the next number (CH12; silver SCH12). Set the 2\u20134 letters in Admin \u2192 Categories & types \u2192 \u22ee \u2192 Item ID letters. Pieces with random PJ-\u2026 IDs: "New IDs" on the same screen, with a preview, then add them to Tags to print.','Settings \u2192 Save customers to my phone contacts (owner, Android app): new customers, also those added on staff phones, are saved to your contacts as "Name (C0)" into your Gmail. Numbers already in your contacts are skipped; nothing is changed or deleted. A one-time button saves customers from before.','Buy on the spot: a third choice, "Ornaments", for gold ornaments and silver articles. Price each line by purity + wastage with labour (\u20b9, \u20b9/g or \u20b9/piece), or by weight \xd7 (rate + labour). It saves his kacchi bill, pays him, then opens the table to tag the pieces.',"Kacchi bill: each line can carry its own labour (\u20b9, \u20b9/g or \u20b9/piece), added to the cash part.",'Reports: "One PDF per series" gives a single file each for sales bills, repair bills, credit notes, old metal vouchers and receipts in the period, in number order (also inside the CA zip).',"Home, Needs attention: updates by itself. A day closed on any phone, booked pieces billed or re-dated, and karigar entries show at once; the backup and rates rows appear on time.","WhatsApp reminders on Home count only the ones not yet sent this month.",'Typing is more forgiving: boxes take "92.5%", "6.14 g", "Rs 500" or "\u20b9500/-". In quick add, purity can be typed as its % (92.5, 925 \u2192 silver 92.5%; 91.6 or 916 \u2192 22K), and a missing purity says where to add it.','Tag code: each piece can have its own short code (e.g. 30, 120), typed in Add stock / Edit piece / quick add. In a tag layout, change the Text box to "Tag code" and each tag prints its piece\'s code. Never shown to customers; stock search finds it.']),t.s)
 B.eZ=A.a(s([99,124,119,123,242,107,111,197,48,1,103,43,254,215,171,118,202,130,201,125,250,89,71,240,173,212,162,175,156,164,114,192,183,253,147,38,54,63,247,204,52,165,229,241,113,216,49,21,4,199,35,195,24,150,5,154,7,18,128,226,235,39,178,117,9,131,44,26,27,110,90,160,82,59,214,179,41,227,47,132,83,209,0,237,32,252,177,91,106,203,190,57,74,76,88,207,208,239,170,251,67,77,51,133,69,249,2,127,80,60,159,168,81,163,64,143,146,157,56,245,188,182,218,33,16,255,243,210,205,12,19,236,95,151,68,23,196,167,126,61,100,93,25,115,96,129,79,220,34,42,144,136,70,238,184,20,222,94,11,219,224,50,58,10,73,6,36,92,194,211,172,98,145,149,228,121,231,200,55,109,141,213,78,169,108,86,244,234,101,122,174,8,186,120,37,46,28,166,180,198,232,221,116,31,75,189,139,138,112,62,181,102,72,3,246,14,97,53,87,185,134,193,29,158,225,248,152,17,105,217,142,148,155,30,135,233,206,85,40,223,140,161,137,13,191,230,66,104,65,153,45,15,176,84,187,22]),t.t)
 B.bgf=A.a(s([231,120,48,89,115,113,120,152,112]),t.t)
 B.aD7=A.a(s([152,179,64,126,170,118,46,70,95]),t.t)
@@ -233780,9 +233780,9 @@ B.brh=A.a(s([255,246,254,255,255,255,255,255,255,255,255]),t.t)
 B.bhe=A.a(s([239,253,254,255,255,255,255,255,255,255,255]),t.t)
 B.Q5=A.a(s([254,255,254,255,255,255,255,255,255,255,255]),t.t)
 B.bmR=A.a(s([B.brh,B.bhe,B.Q5]),t.r)
-B.Pq=A.a(s([255,248,254,255,255,255,255,255,255,255,255]),t.t)
+B.Pp=A.a(s([255,248,254,255,255,255,255,255,255,255,255]),t.t)
 B.bab=A.a(s([251,255,254,255,255,255,255,255,255,255,255]),t.t)
-B.beF=A.a(s([B.Pq,B.bab,B.fx]),t.r)
+B.beF=A.a(s([B.Pp,B.bab,B.fx]),t.r)
 B.zm=A.a(s([255,253,254,255,255,255,255,255,255,255,255]),t.t)
 B.bex=A.a(s([251,254,254,255,255,255,255,255,255,255,255]),t.t)
 B.baw=A.a(s([B.zm,B.bex,B.Q5]),t.r)
@@ -233800,7 +233800,7 @@ B.b98=A.a(s([223,254,254,255,255,255,255,255,255,255,255]),t.t)
 B.b2z=A.a(s([238,253,254,254,255,255,255,255,255,255,255]),t.t)
 B.bgt=A.a(s([B.A1,B.b98,B.b2z]),t.r)
 B.bbz=A.a(s([249,254,255,255,255,255,255,255,255,255,255]),t.t)
-B.brb=A.a(s([B.Pq,B.bbz,B.fx]),t.r)
+B.brb=A.a(s([B.Pp,B.bbz,B.fx]),t.r)
 B.boE=A.a(s([255,253,255,255,255,255,255,255,255,255,255]),t.t)
 B.bew=A.a(s([247,254,255,255,255,255,255,255,255,255,255]),t.t)
 B.beh=A.a(s([B.boE,B.bew,B.fx]),t.r)
@@ -233809,8 +233809,8 @@ B.aPo=A.a(s([B.zm,B.b_6,B.fx]),t.r)
 B.Qd=A.a(s([255,254,254,255,255,255,255,255,255,255,255]),t.t)
 B.b2w=A.a(s([B.Qd,B.Qb,B.fx]),t.r)
 B.bgn=A.a(s([255,254,253,255,255,255,255,255,255,255,255]),t.t)
-B.Pu=A.a(s([250,255,255,255,255,255,255,255,255,255,255]),t.t)
-B.b_3=A.a(s([B.bgn,B.Pu,B.tx]),t.r)
+B.Pt=A.a(s([250,255,255,255,255,255,255,255,255,255,255]),t.t)
+B.b_3=A.a(s([B.bgn,B.Pt,B.tx]),t.r)
 B.aVj=A.a(s([B.boq,B.bgt,B.brb,B.beh,B.aPo,B.b2w,B.b_3,B.lU]),t.wX)
 B.bkR=A.a(s([186,251,250,255,255,255,255,255,255,255,255]),t.t)
 B.ba0=A.a(s([234,251,244,254,255,255,255,255,255,255,255]),t.t)
@@ -233849,7 +233849,7 @@ B.buV=A.a(s([249,255,254,255,255,255,255,255,255,255,255]),t.t)
 B.baV=A.a(s([255,255,254,255,255,255,255,255,255,255,255]),t.t)
 B.azF=A.a(s([B.aZG,B.buV,B.baV]),t.r)
 B.bwM=A.a(s([255,255,253,255,255,255,255,255,255,255,255]),t.t)
-B.baa=A.a(s([B.bwM,B.Pu,B.fx]),t.r)
+B.baa=A.a(s([B.bwM,B.Pt,B.fx]),t.r)
 B.b_1=A.a(s([B.bcz,B.bpz,B.beO,B.b7P,B.blV,B.azF,B.baa,B.Qf]),t.wX)
 B.bnl=A.a(s([B.bbb,B.aVj,B.aVg,B.b_1]),t.B1)
 B.a5i=new A.lJ(1,"rle8")
@@ -242666,7 +242666,7 @@ s($,"dnx","cHt",()=>A.vf(0))
 s($,"dnw","cUV",()=>A.cDr(0))
 s($,"dnv","cHs",()=>A.b2O(0))
 s($,"dsS","cXw",()=>A.cFO(B.tn,B.Nt,257,286,15))
-s($,"dsR","cXv",()=>A.cFO(B.Pp,B.tl,0,30,15))
+s($,"dsR","cXv",()=>A.cFO(B.Po,B.tl,0,30,15))
 s($,"dsQ","cXu",()=>A.cFO(null,B.aJT,0,19,7))
 s($,"dp4","cVy",()=>A.agI(B.buP))
 s($,"dp3","cVx",()=>A.agI(B.b9a))
