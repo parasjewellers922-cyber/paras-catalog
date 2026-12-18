@@ -6,10 +6,10 @@ const CACHE_NAME = 'flutter-app-cache';
 const RESOURCES = {"index.html": "8815dff9a48eefef3e551fe73071b247",
 "/": "8815dff9a48eefef3e551fe73071b247",
 "manifest.json": "c2fe58282970f26dcb41c66ebfcf49ff",
-"version.json": "603f3c736d8a8b3cf541f74ca34a4c60",
+"version.json": "cdddfece5bff7a59cd40bddd1f0dfd9d",
 "flutter.js": "83d881c1dbb6d6bcd6b42e274605b69c",
 "assets/AssetManifest.bin": "08c2322d069406b936c6b135a51641c4",
-"assets/fonts/MaterialIcons-Regular.otf": "395676c89ed1edaf518ab0bfd41e229b",
+"assets/fonts/MaterialIcons-Regular.otf": "93cf067c9483e05e57b9dc874d9f0eb2",
 "assets/NOTICES": "dca92621917deff19182c7f6c1877845",
 "assets/AssetManifest.bin.json": "b04bd6587744ca08e2657edade8eac00",
 "assets/assets/fonts/Poppins-SemiBold.ttf": "2c63e05091c7d89f6149c274971c7c23",
@@ -47,8 +47,8 @@ const RESOURCES = {"index.html": "8815dff9a48eefef3e551fe73071b247",
 "favicon.png": "774b1d1fa80edc7dfc0b1f606d4a6d39",
 "leave_warning.js": "7b84ae3a444c48d572e87f8a4b4d3dad",
 "barcode_scan.js": "d9d2a0b81a2754aca4c74fc5fc1c378b",
-"flutter_bootstrap.js": "9206d3142dd69559d6468945208b1a65",
-"main.dart.js": "237b8bd03b532482bb2ee27dcccb2dfe",
+"flutter_bootstrap.js": "ee375d2e637c802921476a0f31f6b8f3",
+"main.dart.js": "b6b15a752133328e7bf374be6e49d24f",
 "k.html": "668982f9cfd423e362d5ceeeb4e8d5bd"};
 // The application shell files that are downloaded before a service worker can
 // start.
