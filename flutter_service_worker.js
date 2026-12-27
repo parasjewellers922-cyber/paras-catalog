@@ -6,7 +6,7 @@ const CACHE_NAME = 'flutter-app-cache';
 const RESOURCES = {"index.html": "8815dff9a48eefef3e551fe73071b247",
 "/": "8815dff9a48eefef3e551fe73071b247",
 "manifest.json": "c2fe58282970f26dcb41c66ebfcf49ff",
-"version.json": "b83c96438626510dbf1abf3a7d47d7ad",
+"version.json": "e7872a6e7e01851cface83624274caa9",
 "flutter.js": "83d881c1dbb6d6bcd6b42e274605b69c",
 "assets/AssetManifest.bin": "4ad0ef28f4364480592e4b3e47d2462a",
 "assets/fonts/MaterialIcons-Regular.otf": "9198bfc285d04553f1ceb0ea2f0829a0",
@@ -50,8 +50,8 @@ const RESOURCES = {"index.html": "8815dff9a48eefef3e551fe73071b247",
 "favicon.png": "774b1d1fa80edc7dfc0b1f606d4a6d39",
 "leave_warning.js": "7b84ae3a444c48d572e87f8a4b4d3dad",
 "barcode_scan.js": "d9d2a0b81a2754aca4c74fc5fc1c378b",
-"flutter_bootstrap.js": "0f9e6f665d4a2fba79831a91c51dd289",
-"main.dart.js": "63bb066ddc3c5a3c6c8d6505261744a5",
+"flutter_bootstrap.js": "4747e9a856e69542d080d93aa2f1e47a",
+"main.dart.js": "d0123007e87d03ca8be041f985b898fd",
 "k.html": "668982f9cfd423e362d5ceeeb4e8d5bd"};
 // The application shell files that are downloaded before a service worker can
 // start.
